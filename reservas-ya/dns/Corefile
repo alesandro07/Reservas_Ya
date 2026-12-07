@@ -1,0 +1,11 @@
+reservasya.test:53 {
+    hosts {
+        172.28.0.10 portal.reservasya.test
+        172.28.0.10 api.reservasya.test
+        172.28.0.10 login.reservasya.test
+        172.28.0.10 estado.reservasya.test
+        fallthrough
+    }
+    forward . 8.8.8.8
+    log
+}
