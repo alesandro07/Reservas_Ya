@@ -1,0 +1,9 @@
+.env
+*.env
+*.vdi
+*.iso
+__pycache__/
+*.pyc
+postgres_data/
+keycloak_data/
+uptime_kuma_data/
